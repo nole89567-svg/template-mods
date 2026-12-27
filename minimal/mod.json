@@ -1,17 +1,12 @@
 {
-	"geode": "{{ geode }}",
-	"gd": {
-		"win": "2.2091",
-		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
-	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
-	"dependencies": {
-		"geode.node-ids": ">=v1.23.3"
-	}
+  "geode": "4.0.0",
+  "version": "1.0.0",
+  "id": "altf4.auto_deco",
+  "name": "Auto Deco",
+  "developer": "ALTF4",
+  "description": "Tu dong rai deco object trong Level Editor.",
+  "gd": {
+    "win": "2.206",
+    "android": "2.206"
+  }
 }
